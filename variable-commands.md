@@ -24,6 +24,8 @@ Variable commands currently include:
 * [prefs](vc_prefs)
 * [preproc](vc_preproc)
 * [random](vc_random)
+* [replace](vc_replace)
 * [select](vc_select)
+* [sketch](vc_sketch)
 * [theme](vc_theme)
 * [uecide](vc_uecide)
