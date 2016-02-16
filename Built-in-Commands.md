@@ -1,12 +1,29 @@
+Built-in commands are used in scripts to perform operations either on the UECIDE interface itself or to provide a function in a cross-platform manner, such as SSH.
+
 This is a list of the built-in commands that can be used in scripts.
 
-* __builtin_append
-* __builtin_bullet
-* __builtin_cout
-* __builtin_cp
-* __builtin_delay
-* __builtin_dot
-* __builtin_echo
-* __builtin_
-* __builtin_
-* __builtin_
+* [[__builtin_append]]
+* [[__builtin_bullet]]
+* [[__builtin_cout]]
+* [[__builtin_cp]]
+* [[__builtin_delay]]
+* [[__builtin_dot]]
+* [[__builtin_echo]]
+* [[__builtin_ecma]]
+* [[__builtin_end_buffer]]
+* [[__builtin_error]]
+* [[__builtin_exec]]
+* [[__builtin_foreach]]
+* [[__builtin_gpio]]
+* [[__builtin_loadjar]]
+* [[__builtin_lock_port]]
+* [[__builtin_push]]
+* [[__builtin_scp]]
+* [[__builtin_set]]
+* [[__builtin_spin]]
+* [[__builtin_ssh]]
+* [[__builtin_start_buffer]]
+* [[__builtin_stk500]]
+* [[__builtin_unlock_port]]
+* [[__builtin_warning]]
+* [[__builtin_write]]
