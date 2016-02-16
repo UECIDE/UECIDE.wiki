@@ -11,6 +11,7 @@ Executes the provided JavaScript file. This is done by calling the function `run
 Example
 -------
 
+Loads code.js and calls, for example, `run("/tmp/build-870a19b0-af3e-47dd-b85f-a3912eeddd99");`
+
     __builtin_ecma::code.js::${build.path}
 
-    Loads code.js and calls, for example, `run("/tmp/build-870a19b0-af3e-47dd-b85f-a3912eeddd99");`
